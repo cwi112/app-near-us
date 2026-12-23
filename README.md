@@ -1,17 +1,11 @@
 # near_us
 
-A new Flutter project.
+네이버 지도를 쓰는 Flutter 앱(Android · iOS)입니다. 지금은 프로젝트 기본 설정까지만 되어 있습니다.
 
-## Getting Started
+## 실행
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+cp .env.example .env    # 네이버 지도 키를 채웁니다
+fvm flutter pub get
+fvm flutter run --dart-define-from-file=.env
+```
